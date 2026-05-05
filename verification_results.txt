@@ -1,0 +1,45 @@
+Verification date: May 4, 2026
+Student: Alexander Klusa
+
+Environment:
+Python 3.12.3 virtual environment
+TensorFlow 2.18.1
+
+Part 1 command:
+.\.venv\Scripts\python part1_predicting_house_prices\predict_house_prices.py --epochs 100
+
+Part 1 key output:
+x_train: (1022, 10) x_val: (219, 10) x_test: (219, 10)
+y_train: (1022,) y_val: (219,) y_test: (219,)
+Final training accuracy: 0.8777
+Final validation accuracy: 0.9087
+Test loss: 0.2511
+Test accuracy: 0.8995
+
+Part 2 quick-training command:
+.\.venv\Scripts\python part2_image_recognition_cifar10\cnn_cifar10.py --quick --epochs 1
+
+Part 2 quick-training key output:
+x_train shape: (2000, 32, 32, 3)
+y_train shape: (2000, 1)
+Final training accuracy: 0.1125
+Final validation accuracy: 0.205
+Test loss: 2.1993
+Test accuracy: 0.224
+Saved model: my_cifar10_model_generated.h5
+
+Part 2 pretrained verification command:
+.\.venv\Scripts\python part2_image_recognition_cifar10\cnn_cifar10.py --quick --pretrained
+
+Part 2 pretrained key output:
+x_train shape: (2000, 32, 32, 3)
+y_train shape: (2000, 1)
+Loaded original trained weights: my_cifar10_model.h5
+Test loss: 0.7134
+Test accuracy: 0.742
+Top predictions for cat.jpg:
+1. cat: 0.7201
+2. horse: 0.1041
+3. dog: 0.0611
+4. deer: 0.0518
+5. frog: 0.0217

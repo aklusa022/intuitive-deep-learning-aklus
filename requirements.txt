@@ -1,0 +1,6 @@
+tensorflow>=2.16,<2.19
+pandas>=2.0
+scikit-learn>=1.4
+matplotlib>=3.8
+scikit-image>=0.23
+h5py>=3.10
